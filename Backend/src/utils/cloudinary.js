@@ -40,6 +40,7 @@ const deleteOnCloudinary = async (file) => {
       resource_type: file.resource_type,
     });
 
+    console.log(response);
     return response;
   } catch (error) {
     return null;
